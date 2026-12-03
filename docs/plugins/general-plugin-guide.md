@@ -115,12 +115,12 @@ module.exports = config
 :::info Plugin Types
 Use the `pluginType` that matches the kind of plugin:
 
-| Plugin                  | `pluginType`                 |
-| ----------------------- | ---------------------------- |
-| Capture form field      | `CAPTURE_FORM_FIELD`         |
-| Capture enrollment      | `CAPTURE_TRACKER_ENROLLMENT` |
-| Capture bulk data entry | `TRACKER_BULK_DATA_ENTRY`    |
-| Dashboard               | `DASHBOARD`                  |
+| Plugin                  | `pluginType`              |
+| ----------------------- | ------------------------- |
+| Capture form field      | `CAPTURE_FORM_FIELD`      |
+| Capture enrollment      | `CAPTURE_ENROLLMENT`      |
+| Capture bulk data entry | `TRACKER_BULK_DATA_ENTRY` |
+| Dashboard               | `DASHBOARD`               |
 
 `DASHBOARD` is required: DHIS2 only lists apps with `pluginType` `DASHBOARD` (or without a `pluginType`) in the Dashboard item selector. The Capture app does not read `pluginType`, since Capture plugins are placed through configuration; the other values are a convention that describes the plugin in `/api/apps` and on the App Hub. Values may only contain `A-Z`, `0-9`, `-` and `_`.
 :::
